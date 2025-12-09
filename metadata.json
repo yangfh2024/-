@@ -1,0 +1,7 @@
+{
+  "name": "PlantLens AI",
+  "description": "Smart plant identification and care guide powered by Gemini AI",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
